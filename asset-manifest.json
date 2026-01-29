@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/pla/static/css/main.ecdbf168.css",
+    "main.js": "/pla/static/js/main.fb4ef2a4.js",
+    "index.html": "/pla/index.html",
+    "main.ecdbf168.css.map": "/pla/static/css/main.ecdbf168.css.map",
+    "main.fb4ef2a4.js.map": "/pla/static/js/main.fb4ef2a4.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ecdbf168.css",
+    "static/js/main.fb4ef2a4.js"
+  ]
+}
